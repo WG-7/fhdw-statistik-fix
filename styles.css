@@ -1,0 +1,121 @@
+.fhdw-statfix-inline,
+.fhdw-statfix-inline * {
+  box-sizing: border-box;
+}
+
+.fhdw-statfix-inline {
+  display: inline-flex;
+  width: 150px;
+  height: 64px;
+  margin-left: 12px;
+  vertical-align: middle;
+}
+
+.fhdw-statfix-inline-chart {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  gap: 3px;
+  padding: 2px 4px 0;
+}
+
+.fhdw-statfix-inline-column {
+  display: grid;
+  flex: 1 1 0;
+  grid-template-rows: 14px 34px 14px;
+  align-items: end;
+  justify-items: center;
+  min-width: 14px;
+  max-width: 24px;
+  color: #286090;
+  font-size: 9px;
+  line-height: 12px;
+}
+
+.fhdw-statfix-inline-count,
+.fhdw-statfix-inline-grade {
+  white-space: nowrap;
+}
+
+.fhdw-statfix-inline-count {
+  font-weight: 600;
+}
+
+.fhdw-statfix-inline-bar {
+  align-self: end;
+  width: min(16px, 100%);
+  border: 1px solid #286090;
+  border-bottom: 0;
+  background: #337ab7;
+}
+
+.fhdw-statfix-highlight-own-grade
+  .fhdw-statfix-own-grade
+  .fhdw-statfix-inline-bar {
+  border-color: #a61b1b;
+  background: #d33434;
+}
+
+.fhdw-statfix-highlight-own-grade .fhdw-statfix-own-grade {
+  color: #a61b1b;
+}
+
+.fhdw-statfix-hide-statistics .fhdw-statfix-inline {
+  display: none !important;
+}
+
+.fhdw-statfix-inline-grade {
+  width: 100%;
+  border-top: 1px solid #9cb9d1;
+  padding-top: 1px;
+  text-align: center;
+}
+
+.fhdw-statfix-inline-loading {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #d5d9de;
+  background: repeating-linear-gradient(
+    90deg,
+    #eef0f2 0,
+    #eef0f2 8px,
+    transparent 8px,
+    transparent 11px
+  );
+}
+
+.fhdw-statfix-inline-loading::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+  content: "";
+  animation: fhdw-statfix-loading 1s linear infinite;
+}
+
+.fhdw-statfix-inline-error {
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  border: 1px solid #a94442;
+  border-radius: 3px;
+  color: #a94442;
+  font-weight: 700;
+}
+
+@keyframes fhdw-statfix-loading {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fhdw-statfix-inline-loading::after {
+    animation: none;
+  }
+}

@@ -1,0 +1,46 @@
+:root {
+  color: #17212b;
+  background: #f7f9fb;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+body {
+  width: 280px;
+  margin: 0;
+}
+
+main {
+  border-top: 4px solid #286090;
+}
+
+fieldset {
+  margin: 0;
+  padding: 8px 16px 12px;
+  border: 0;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 38px;
+  gap: 12px;
+  cursor: pointer;
+}
+
+label + label {
+  border-top: 1px solid #e5e9ed;
+}
+
+input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #286090;
+}
+
+input:focus-visible {
+  outline: 2px solid #286090;
+  outline-offset: 2px;
+}
