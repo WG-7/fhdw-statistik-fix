@@ -1,10 +1,21 @@
 # FHDW Prüfungsstatistik
 
-Browser-Erweiterung für die Notenübersicht auf `my.fhdw.de`.
+Browser-Erweiterung für die Notenübersicht auf `my.fhdw.de`
 
 - zeigt Prüfungsstatistiken direkt neben dem Durchschnitt
 - markiert die Kategorie der eigenen Note rot
 - lässt sich über das Erweiterungssymbol ein- und ausblenden
+
+Die angezeigten Daten stammen von der FHDW selbst. Diese Erweiterung verarbeitet und zeigt sie lediglich an.
+
+# Vorher
+
+![Ohne Erweiterung](img/without.png)
+![Ohne Erweiterung (Klick auf den Durchschnitt)](img/without2.png)
+
+# Nachher
+
+![Mit Erweiterung](img/with.png)
 
 ## Firefox
 
