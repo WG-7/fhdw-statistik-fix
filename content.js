@@ -64,6 +64,13 @@
     return /^\d+(?:[,.]\d+)?$/.test(element.textContent?.trim() || "");
   }
 
+  // Rounds a grade average to its nearest grade class, e.g. "1,7" -> 2.
+  function parseGradeCategory(text) {
+    const match = text?.trim().match(/^([1-5](?:[,.]\d+)?)$/);
+    if (!match) return null;
+    return Math.round(Number(match[1].replace(",", ".")));
+  }
+
   function findOwnGradeCategory(element) {
     const row = element.closest("tr");
     const statisticCell = element.closest("td, th");
@@ -72,8 +79,8 @@
     for (const cell of row.cells) {
       if (cell === statisticCell) break;
 
-      const match = cell.textContent?.trim().match(/^([1-5])(?:[,.]\d+)?$/);
-      if (match) return Number(match[1]);
+      const grade = parseGradeCategory(cell.textContent);
+      if (grade !== null) return grade;
     }
 
     return null;
